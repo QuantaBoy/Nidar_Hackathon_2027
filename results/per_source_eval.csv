@@ -1,0 +1,14 @@
+model,source,images,P,R,mAP50,mAP50-95,deploy_conf
+new,ALL,3336,0.73,0.498,0.574,0.328,0.0
+new,cctv-indoor-person-detection,56,0.95,0.927,0.955,0.624,
+new,coco,1501,0.764,0.624,0.709,0.455,
+new,drone-based-human-detection,552,0.456,0.286,0.286,0.103,
+new,dummy2-l4wwq,20,0.988,1.0,0.995,0.557,
+new,fall-detection-ca3o8,450,0.832,0.767,0.861,0.599,
+new,fallen-people---interim-dataset-complete,98,0.942,0.887,0.961,0.718,
+new,mannequin-zssvq,24,0.657,0.8,0.769,0.536,
+new,mannequins-detection,17,0.968,0.984,0.983,0.754,
+new,sard_yolo,198,0.869,0.592,0.696,0.345,
+new,uav-sar-human-detection-dataset,26,0.025,1.0,0.181,0.036,
+new,ur-fall-detection-dataset-wrh0o,200,0.999,0.995,0.995,0.857,
+new,visdrone,194,0.543,0.386,0.412,0.155,
